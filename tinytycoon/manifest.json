@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Tiny Tycoon",
+  "version": "1.0",
+  "description": "Jogo incremental estilo clicker",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": []
+}

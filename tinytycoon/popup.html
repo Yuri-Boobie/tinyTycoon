@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Tiny Tycoon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>⛏️ GOLD RUSH</h1>
+            <div class="gold-display">
+                <span id="gold">0</span> OURO
+                <small><span id="ops">0</span>/s</small>
+            </div>
+        </header>
+
+        <main>
+            <section class="click-section">
+                <button id="mine-btn" class="mine-btn">MINERAR</button>
+                <div class="stats">
+                    <span>Cliques: <b id="clicks">0</b></span>
+                    <span>Total: <b id="total">0</b></span>
+                </div>
+            </section>
+
+            <section class="shop">
+                <h2>👥 Trabalhadores</h2>
+                <div id="workers-list"></div>
+            </section>
+
+            <section class="shop">
+                <h2>🚀 Upgrades</h2>
+                <div id="upgrades-list"></div>
+            </section>
+            
+            <footer>
+                <button id="reset" class="btn-reset">Reset</button>
+                <span id="status">Ok</span>
+            </footer>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

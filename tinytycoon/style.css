@@ -1,0 +1,84 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    width: 360px;
+    background: #1a1a2e;
+    color: #eee;
+    font-family: 'Courier New', monospace;
+    padding: 10px;
+}
+
+.game-container { display: flex; flex-direction: column; gap: 10px; }
+
+header { text-align: center; border-bottom: 2px solid #16213e; padding-bottom: 10px; }
+
+h1 { color: #f1c40f; font-size: 1.4rem; margin-bottom: 5px; }
+
+.gold-display {
+    background: #0f3460;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.gold-display small { display: block; color: #888; font-size: 0.7rem; margin-top: 3px; }
+
+.click-section { text-align: center; padding: 10px 0; }
+
+.mine-btn {
+    width: 100%;
+    padding: 20px;
+    font-size: 1.5rem;
+    font-family: inherit;
+    font-weight: bold;
+    background: #e94560;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #c0392b;
+    transition: all 0.1s;
+}
+
+.mine-btn:active { transform: translateY(4px); box-shadow: none; }
+
+.stats { display: flex; justify-content: space-between; margin-top: 10px; font-size: 0.75rem; color: #888; }
+
+.shop { background: #16213e; padding: 10px; border-radius: 5px; }
+
+.shop h2 { font-size: 0.9rem; border-bottom: 1px solid #333; padding-bottom: 5px; margin-bottom: 8px; }
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0f3460;
+    margin-bottom: 5px;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+.item-info h3 { font-size: 0.85rem; }
+.item-info p { font-size: 0.7rem; color: #888; }
+
+.buy-btn {
+    background: #27ae60;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.75rem;
+}
+
+.buy-btn:disabled { background: #555; cursor: not-allowed; }
+
+.buy-btn.bought { background: #f39c12; }
+
+footer { display: flex; justify-content: space-between; align-items: center; margin-top: 5px; }
+
+.btn-reset { background: #c0392b; color: #fff; border: none; padding: 5px 10px; border-radius: 3px; cursor: pointer; font-size: 0.7rem; }
+
+#status { font-size: 0.7rem; color: #666; }
